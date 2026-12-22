@@ -15,7 +15,7 @@
 ## 접근
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[매출·고객·상권<br/>데이터 결합] --> B[최근 5개월로<br/>길이 통일]
     B --> C[변수 정리<br/>81개 열]
     C --> D[CatBoost<br/>폐업 위험 예측]
